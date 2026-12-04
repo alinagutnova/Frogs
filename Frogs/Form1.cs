@@ -48,6 +48,7 @@ namespace Frogs
                 dataGridViewSwamp.Columns.Add(imageColumn);
             }
             Width = swamp_size * 200 + 20;
+            dataGridViewSwamp.Rows[0].Height = 148;
 
             frog_left = new Bitmap("images/frog_left.png");
             frog_right = new Bitmap("images/frog_right.png");

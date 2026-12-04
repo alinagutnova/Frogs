@@ -35,7 +35,7 @@
             // 
             // statusStrip1
             // 
-            statusStrip1.Location = new Point(0, 161);
+            statusStrip1.Location = new Point(0, 151);
             statusStrip1.Name = "statusStrip1";
             statusStrip1.Size = new Size(800, 22);
             statusStrip1.TabIndex = 1;
@@ -52,7 +52,7 @@
             dataGridViewSwamp.Name = "dataGridViewSwamp";
             dataGridViewSwamp.RowHeadersVisible = false;
             dataGridViewSwamp.RowHeadersWidthSizeMode = DataGridViewRowHeadersWidthSizeMode.DisableResizing;
-            dataGridViewSwamp.Size = new Size(800, 161);
+            dataGridViewSwamp.Size = new Size(800, 151);
             dataGridViewSwamp.TabIndex = 2;
             dataGridViewSwamp.CellContentClick += dataGridViewSwamp_CellContentClick;
             // 
@@ -60,7 +60,7 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 183);
+            ClientSize = new Size(800, 173);
             Controls.Add(dataGridViewSwamp);
             Controls.Add(statusStrip1);
             Name = "FormMain";
